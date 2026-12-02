@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 Connects OpenCode to [SaveSlot](https://saveslot.ai): the user's long-term record of spending, workouts, budgets, progress and anything else they track, shared by every agent they use, each value with its sources and history. What you record from OpenCode, Claude, ChatGPT or any other connected agent, the next one can answer from.
 
-This is a community plugin made by FluxVita, the makers of SaveSlot. It is not made or endorsed by the OpenCode project.
+This is a community plugin made by Fluxvita Corporation, the makers of SaveSlot. It is not made or endorsed by the OpenCode project.
 
 When OpenCode loads the [plugin](https://opencode.ai/docs/plugins/), it adds two things:
 
