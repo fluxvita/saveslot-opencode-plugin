@@ -1,6 +1,6 @@
 {
   "name": "saveslot-opencode-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "SaveSlot for OpenCode: adds the hosted SaveSlot MCP server and a saveslot skill.",
   "license": "Apache-2.0",
