@@ -4,7 +4,7 @@
 
 把 OpenCode 接到 [SaveSlot](https://saveslot.ai)：你长期记下的开销、运动、预算、进度和其他在跟踪的事，所有 Agent 共用一份，每个值都带来源和历史。在 OpenCode、Claude、ChatGPT 或其他已连接的 Agent 里记下的，下一个都能接着回答。
 
-这是 SaveSlot 的出品方 FluxVita 做的社区插件，不是 OpenCode 项目 官方出品，也未经其认可。
+这是 SaveSlot 的出品方 Fluxvita Corporation 做的社区插件，不是 OpenCode 项目 官方出品，也未经其认可。
 
 OpenCode 加载这个[插件](https://opencode.ai/docs/plugins/)后，会多两样东西：
 
