@@ -10,7 +10,7 @@ How the plugin is put together, how to try a change in OpenCode, and the checks 
 | --- | --- |
 | `package.json` | Declares the `./server` entry OpenCode loads. No dependencies: the plugin is loaded as it is. |
 | `server.js` | The plugin: a `config` hook that adds the hosted SaveSlot MCP server (OAuth, discovered from the server's 401; no key or secret) and this package's `skills/` folder. A `saveslot` server the user configured is left as it is. |
-| `skills/saveslot/SKILL.md` | When SaveSlot fits, when to read, when to offer to record, and how to connect. |
+| `skills/saveslot/SKILL.md` | When SaveSlot fits, when to read, when to record, and how to connect. |
 
 ## Checks
 
